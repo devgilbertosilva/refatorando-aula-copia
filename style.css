@@ -1,0 +1,227 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body{
+    font-family: Arial, Helvetica, sans-serif;/*fonte de toda a pagina*/
+    background-color:#f5fdf7 ;/* verde bem claro de fundo*/
+    color: #333;
+    line-height: 1.6;/* distancia entre as linhas da pagina*/
+ }
+ .main{
+    max-width: 1200px;       
+    margin: 0 auto;          
+    padding: 0 20px;         
+    box-sizing: border-box; 
+    width: 100%;
+ }            
+
+ .topo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #ffff;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+ }
+ .logo h1{
+    font-size: 28px;
+    color:#2e7d32;
+    padding-left: 20px;
+}
+.nav-menu ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin-left: auto;
+    
+}
+.nav-menu li{
+    cursor: pointer;
+    font-weight: bold;
+    color:#444;
+    transition: 0.3s;
+}
+.nav-menu li:hover{
+  color: #2e7d32;
+}
+.banner img{
+    width: 100%;
+    height: 400px;
+    margin: 30px auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+.suplementos{
+    width: 62.5em;
+    margin: 40px auto;
+    padding: 20px;
+}
+.suplementos h2 {
+  color: #2e7d32;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+.produtos{
+    display: flex;
+    justify-content: center;
+    margin-top:20px;
+    gap:30px ;
+    flex-wrap: wrap;
+}
+.produto {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+.produto h3{
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+}
+
+.produto img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+.beneficios{
+    background-color: #f5fdf7;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+     max-width: 90%;
+     padding: 30px;
+}
+.beneficios h2{
+    color: #2e7d32;
+    letter-spacing: 0.05em;
+}
+.beneficios p{
+    color: #333;
+    font-size: 18px;
+}
+.lista-beneficios{
+    margin-left: 20px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.depoimentos{
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+.depoimentos h2{
+    color: #2e7d32;
+    letter-spacing: 0.05em;
+}
+.pessoas-depoimentos{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.pessoa {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    
+}
+.pessoa h4{
+    color: #2e7d32;
+    font-size: 18px;
+}
+.pessoa p{
+    padding-right: 100px;
+    color: rgb(88, 184, 150);
+    font-weight: bold;
+}
+.formulario-contato{
+    max-width: 90%;
+    background-color: #f5fdf7;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08) ;
+}
+.formulario-contato h2{
+    color: #2e7d32;
+    letter-spacing: 0.05em;
+    margin-bottom: 20px;
+}
+form div{
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input[type="text"]{
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+.rodape footer {
+  display: flex;
+  justify-content: space-between; /* empurra os dois para as laterais */
+  gap: 40px; /* espaçamento entre os dois blocos */
+  padding: 20px 25%; /* espaço interno nas bordas esquerda e direita */
+  background-color: #2e7d32;
+  color: #f5fdf7;
+  border-top: 1px solid #ccc;
+  flex-wrap: wrap; /* para que se ajustem em telas pequenas */
+}
+footer h5{
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.footer1{
+    max-width: 30%;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+
+}
+.footer2{
+    max-width: 30%;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+.footer2 li{
+    list-style: none;
+}
+.footer2 li{
+    cursor: pointer;
+    font-weight: bold;
+    color:#f5fdf7;
+    transition: 0.3s;
+}
+.footer2 li:hover{
+  color: #2e7d32;
+}
+.reservado {
+    text-align: center;
+    margin-top: 20px;           
+    font-size: 15px;            
+    color: white;              
+    font-style: italic;
+}         

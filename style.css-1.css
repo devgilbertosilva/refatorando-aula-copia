@@ -1,0 +1,199 @@
+  /* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5fdf7; /* verde bem clarinho */
+  color: #333;
+  line-height: 1.6;/* distancia de uma linha da outra de todos os paragrafos da pagina*/
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+  font-size: 28px;
+  color: #2e7d32; /* verde escuro */
+  
+}
+
+/* Menu */
+.nav-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-menu li {
+  cursor: pointer;
+  font-weight: bold;
+  color: #444;
+  transition: color 0.3s;
+}
+
+.nav-menu li:hover {
+  color: #2e7d32;
+}
+
+/* Banner */
+.banner img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+  margin: 30px auto;
+  border-radius: 8px;
+}
+
+/* Suplementos */
+.suplementos {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.suplementos h2 {
+  color: #2e7d32;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.produtos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.produto {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+.produto:hover {
+  transform: scale(1.03);
+}
+
+.produto img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Benefícios */
+.beneficios {
+  background-color: #ffffff;
+  padding: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.beneficios h2 {
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.lista-beneficios {
+  margin-left: 20px;
+  margin-top: 15px;
+}
+
+/* Depoimentos */
+.depoimentos {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.pessoas-depoimentos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.pessoa {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* Formulário de contato */
+.formulario-contato {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.formulario-contato h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+form div {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Rodapé */
+.rodape {
+    display: flex;
+  background-color: #2e7d32;
+  color: #ffffff;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer1,
+.footer2 {
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+.footer2 ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.footer2 li {
+  margin-bottom: 5px;
+}
